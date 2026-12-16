@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/omarchy/omarchy/main/schemas/plugin.json",
+  "schemaVersion": 1,
+  "id": "weston.tray",
+  "name": "System Tray (Dropdown Flyout)",
+  "version": "1.0.0",
+  "author": "Weston",
+  "license": "MIT",
+  "description": "Windows-style system tray for the Omarchy bar: hidden icons and tray-section widgets open in a drop-down flyout below the bar instead of expanding inline.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Tray.qml"
+  },
+  "barWidget": {
+    "displayName": "System Tray (Dropdown Flyout)",
+    "description": "Status notifier items in a Windows-style drop-down flyout below the bar. Pinned icons stay on the bar; hidden icons and tray-section widgets live in the flyout.",
+    "category": "Status",
+    "allowMultiple": false
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.tray"
+  }
+}
