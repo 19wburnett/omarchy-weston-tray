@@ -47,6 +47,7 @@ Update later with `omarchy plugin update weston.tray`. To uninstall, swap the id
 ## Notes
 
 - This is a fork of Omarchy's built-in `omarchy.tray` widget; all changes are in `Tray.qml` (`TrayModel.js` is unchanged upstream code).
+- Dependencies: none beyond Omarchy itself — only the shell's built-in Quickshell bar-widget APIs, the same ones the stock tray uses.
 - The flyout is a full-screen layer window with everything but the card click-through, so tray-section widgets keep working as ordinary bar widgets. Their panels normally anchor to the bar's edge; hosted in the flyout, they receive a small forwarding `bar` shim whose `barSizeFor()` reports the flyout card's far edge — that's what makes their panels hang below the card. Tray icon menus get the same treatment via a synthetic anchor on the card's bottom edge.
 - Developed and tested with a top bar. The positioning math covers the other bar edges, but panels-below-the-card is exercised on top.
 - One known degradation: while dragging a widget toward the tray section, the inline drop outline isn't drawn (the flyout lives in its own window and has no rectangle in the bar). Dragging itself works as before.
